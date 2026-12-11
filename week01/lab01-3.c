@@ -2,10 +2,10 @@
 #include<stdio.h>
 int main()
 {
-  double preGrade = 1.75;
+  float preGrade = 1.75;
   int preCredit = 21;
   int credit = 18;
-  double requiredGrade = 2.00;
+  float requiredGrade = 2.00;
   //------------------------
   double semesterGPA = (requiredGrade * (preCredit + credit) - (preGrade * preCredit)) / credit;
 
