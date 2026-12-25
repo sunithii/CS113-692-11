@@ -5,7 +5,7 @@
 // count target in n
 int count_target(int n, int target)
 {
-    
+    if ()
                                                         
 }
 
