@@ -10,3 +10,6 @@
 ## WEEK 3
 add() | ทำ quiz Gateway 1-3 | function core, function definition | local, global variables | ชื่อตัวแปร, address, ค่าใน address |
 void(); ไม่ส่งค่ากลับ | for (){} | printLine() | recursive function | <math.h> | <ctype.h> | Lab-03 
+
+## WEEK 4
+เรียนเรื่อง array, การเข้าถึง array ขยายขนาดไม่ได้ | sizeof() เอาขนาดของ array | Lab-04
